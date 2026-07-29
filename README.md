@@ -10,6 +10,7 @@
 * RiseOJ [Pacto7107](https://riseoj.com/auth/user/76/)
 * 백준 [Pacto7107](https://boj.kr/u/pacto7107)
 * 솔브드 [Pacto7107](https://solved.ac/profile/pacto7107)
+* Nexus [Pacto7107](https://luca5011.github.io/Nexus/profile.html?id=4bc15def-3fb4-4251-8780-c2b43b8a1e85)
 * 한컴타자 Pacto7107
 * 마이컴파일러 [Pacto7107](https://www.mycompiler.io/@Pacto7107)
 
