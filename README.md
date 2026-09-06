@@ -1,6 +1,6 @@
-## Pacto7107
+# Pacto7107
 
-### links
+## links
 * 나무위키 [Pacto7107](https://namu.wiki/w/%EC%82%AC%EC%9A%A9%EC%9E%90:Pacto7107)
 * 알파위키 [Pacto7107](https://www.alphawiki.org/w/사용자:Pacto7107)
 * 위키백과 [Pacto7107](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:Pacto7107)
@@ -14,7 +14,7 @@
 * 한컴타자 Pacto7107
 * 마이컴파일러 [Pacto7107](https://www.mycompiler.io/@Pacto7107)
 
-### profile
+## profile
 [![Solved.ac
 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=pacto7107)](https://solved.ac/pacto7107)  
 [![RiseOJ](https://riseoj.com/api/user/Pacto7107/badge.svg)](https://riseoj.com/auth/user/76/)  
