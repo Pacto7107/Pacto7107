@@ -20,3 +20,4 @@
 ## profile
 [![Solved.ac
 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=pacto7107)](https://solved.ac/u/pacto7107)  
+![Pacto7107's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pacto7107&show_icons=true&theme=cobalt)
